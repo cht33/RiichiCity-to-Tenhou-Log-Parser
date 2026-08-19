@@ -1,3 +1,5 @@
+
+
 # RiichiCity-to-Tenhou-Log-Parser
 
 ## Summary
@@ -10,4 +12,4 @@ Download the paifu (牌譜, game record) logs from [zx-api.pesiu.org](https://zx
 ```
 python convert.py <riichi_city_log_file> <tenhou6_log_file> [init_point]
 ```
-if `init_point` is no None, the point of each player in each kyoku will be around `init_point`.
+if `init_point` is not None, the point of each player in each kyoku will be around `init_point`.
